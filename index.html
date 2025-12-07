@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Immune_Lifestyle</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.png/favicon.png" type="image/png">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="Images/Immunboost-senior-women-50-600x538.png" alt="logo">
+        </div>
+
+        <div class="search-bar">
+            <input type="text" placeholder="Search medicines">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Account</a></li>
+            </ul>
+        </nav>
+
+        <div class="icons">
+            <a href="cart.html" title="View Cart">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Health Made Simple<br>Shop Your Essentials with Ease</h1>
+            <p>Get affordable and quality medicines delivered to your doorstep</p>
+            <a href="product.html" class="btn">Shop Now →</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="Images/hormone balance.jpg" alt="hormone balance">
+        </div>
+    </section>
+
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="featured">
+        <h2>Featured Products</h2>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="Images/Paracetamol.jpg" alt="Paracetamol">
+                <h3>Paracetamol</h3>
+                <p>₦800</p>
+                <button onclick="addToCart({name: 'Paracetamol', price: 800, image: 'Images/Paracetamol.jpg'})">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="Images/Hormone.jpg" alt="Antibiotics">
+                <h3>Antibiotics</h3>
+                <p>₦500</p>
+                <button onclick="addToCart({name: 'Antibiotics', price: 500, image: 'Images/Hormone.jpg'})">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="Images/Daravit.jpg" alt="Vitamin C">
+                <h3>Vitamin C</h3>
+                <p>₦600</p>
+                <button onclick="addToCart({name: 'Vitamin C', price: 600, image: 'Images/Daravit.jpg'})">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="Images/Amocillin.jpg" alt="Amoxicillin">
+                <h3>Amoxicillin</h3>
+                <p>₦600</p>
+                <button onclick="addToCart({name: 'Amoxicillin', price: 600, image: 'Images/Amocillin.jpg'})">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FAQ SECTION -->
+    <section class="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="accordion">
+
+            <div class="accordion-item">
+                <button class="accordion-btn">
+                    <span>Is Immune_Lifestyle a Registered Pharmacy?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="accordion-content">
+                    <p>Yes, Immune_Lifestyle is a registered and verified online health store.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-btn">
+                    <span>How do I order?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="accordion-content">
+                    <p>You can order by adding items to your cart and proceeding to checkout.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-btn">
+                    <span>Do you deliver nationwide?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="accordion-content">
+                    <p>Yes, we deliver to all states in Nigeria through trusted couriers.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-btn">
+                    <span>Can I return a product?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="accordion-content">
+                    <p>Returns are accepted within 7 days if unopened and in good condition.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+
+            <div class="contact">
+                <h3>Contact Info</h3>
+                <p>Address: 34 Okpanam Road, Asaba, Delta State</p>
+                <p>Phone: +234 706 050 3990</p>
+                <p>Email: evestar@gmail.com</p>
+            </div>
+
+            <div class="support">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="contact.html">Help Center</a></li>
+                    <li><a href="login.html">My Account</a></li>
+                    <li><a href="login.html">Order History</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="privacy.html">Terms and Conditions</a></li>
+                </ul>
+            </div>
+
+            <div class="social">
+                <h3>Follow Us</h3>
+
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank">
+                        <i class="fab fa-facebook"></i> Facebook
+                    </a>
+                </div>
+
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="rights">© Immune_Lifestyle 2025. All Rights Reserved.</p>
+    </footer>
+
+    <a href="https://wa.me/2347060503990" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>

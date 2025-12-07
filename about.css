@@ -1,0 +1,310 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background: #f9f9f9;
+    color: #333;
+}
+
+/*==== NAVBAR === */
+.navbar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 10px 20px;
+    background: #0f2e44;
+    color: #fff;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo img {
+    height: 40px;
+}
+
+.search-bar {
+    flex: 1;
+    margin: 10px 20px;
+    display: flex;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 5px;
+}
+
+.search-bar button {
+    padding: 5px 10px;
+    background: #fff;
+    color: #0f2e44;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 15px;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: #fff;
+}
+
+nav ul a:hover {
+    color: #0e3b6b;
+}
+
+.icons {
+    display: flex;
+    gap: 10px;
+    font-size: 20px;
+}
+
+.icons i {
+    font-size: 20px;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+/*==== SECTIONS ===*/
+section {
+    padding: 60px 10%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background-color: #e6f2ff;
+}
+
+h2 {
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/*=== About Section === */
+.about, .mission {
+    flex-wrap: wrap;
+}
+
+.about .text, .mission .text {
+    flex: 1 1 100%;
+    padding: 20px;
+}
+
+/*=== Why choose Us ===*/
+.why-choose {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.why-choose p {
+    margin-top: 20px;
+}
+
+.reasons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+/*=== CTA Section ===*/
+.cta {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 5%;
+}
+
+.cta .btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 10px;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.btn.explore {
+    background-color: #0099cc;
+    color: #fff;
+}
+
+.btn.contact {
+    background-color: #fff;
+    border: 2px solid #0099cc;
+    color: #0099cc;
+}
+
+.btn.contact:hover {
+    background-color: #0099cc;
+    color: #fff;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/*=== Animation ===*/
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/*=== FOOTER ===*/
+footer {
+    background: #31404b;
+    color: #fff;
+    padding: 20px 10%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-content h3 {
+    margin-bottom: 10px;
+}
+
+.footer-content ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-content a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-content a:hover {
+    color: #0e3b6b;
+}
+
+.rights {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 5px #999;
+    z-index: 100;
+}
+
+.whatsapp-float i {
+    margin-top: 15px;
+}
+
+.whatsapp-float:hover {
+    background-color: #1ebe5a;
+}
+
+/*=== MEDIA QUERIES ===*/
+@media (max-width: 1024px) {
+    section {
+        padding: 60px 8%;
+    }
+    .search-bar {
+        margin: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .icons {
+        margin-top: 10px;
+    }
+
+    section {
+        padding: 40px 5%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .about .text, .mission .text {
+        padding: 10px;
+    }
+
+    .reasons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cta {
+        padding: 40px 5%;
+    }
+
+    footer {
+        padding: 20px 5%;
+    }
+}
+
+@media (max-width: 480px) {
+    .search-bar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .search-bar input {
+        flex: 1;
+    }
+
+    section {
+        padding: 30px 3%;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .cta .btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

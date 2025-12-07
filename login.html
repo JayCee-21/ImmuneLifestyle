@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Immune_Lifestyle - Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="icon" href="favicon.png/favicon.png" type="image/png">
+    <script src="login.js" defer></script>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/Immunboost-senior-women-50-600x538.png" alt="logo">
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search medicines">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Account</a></li>
+            </ul>
+        </nav>
+        <div class="icons">
+            <a href="cart.html" title="View Cart">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-count">0</span>
+            </a>
+            <i class="fas fa-tachometer"></i>
+        </div>
+    </header>
+
+    <!-- Login/Register Section -->
+    <div class="container">
+        <!-- Login Form -->
+        <div class="form-box" id="login-form">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <label for="login-email">Email Address</label>
+                <input type="email" id="login-email" placeholder="Enter your email" required>
+
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" placeholder="Enter your password" required>
+
+                <div class="form-options">
+                    <div>
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Remember Me</label>
+                    </div>
+                    <a href="forgot-password.html">Forgot Password</a>
+                </div>
+
+                <button class="btn" type="submit">Login</button>
+
+                <p class="switch-text">
+                    Don't have an account? 
+                    <a href="#" id="show-register">Register Now</a>
+                </p>
+            </form>
+        </div>
+
+        <!-- Register Form -->
+        <div class="form-box hidden" id="register-form">
+            <h2>Register</h2>
+            <form id="registerForm">
+                <label for="register-name">Full Name</label>
+                <input type="text" id="register-name" placeholder="Enter your full name" required>
+
+                <label for="register-email">Email Address</label>
+                <input type="email" id="register-email" placeholder="Enter your email" required>
+
+                <label for="register-phone">Phone Number</label>
+                <input type="tel" id="register-phone" placeholder="Enter your phone number" required>
+
+                <label for="register-password">Password</label>
+                <input type="password" id="register-password" placeholder="Create a password" required>
+
+                <label for="register-confirm-password">Confirm Password</label>
+                <input type="password" id="register-confirm-password" placeholder="Confirm password" required>
+
+                <button type="submit" class="btn">Register</button>
+
+                <p class="switch-text">
+                    Already have an account? 
+                    <a href="#" id="show-login">Login</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="contact">
+                <h3>Contact Info</h3>
+                <p>Address: 34, Okpanam Road, Asaba, Delta State</p>
+                <p>Phone: +234 706 050 3990</p>
+                <p>Email: evestar@gmail.com</p>
+            </div>
+            <div class="support">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="contact.html">Help Center</a></li>
+                    <li><a href="login.html">My Account</a></li>
+                    <li><a href="login.html">Order History</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="privacy.html">Terms and Conditions</a></li>
+                </ul>
+            </div>
+            <div class="social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i>Facebook</a>
+                </div>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i>Instagram</a>
+                </div>
+            </div>
+        </div>
+        <p class="rights">&copy; Immune_Lifestyle. 2025. All Rights Reserved</p>
+    </footer>
+
+    <a href="https://wa.me/2347060503990" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    
+</body>
+</html>
